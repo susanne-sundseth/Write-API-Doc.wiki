@@ -14,6 +14,8 @@
 # Functionality
 * Functionality corresponds to the [Core Resources](https://docs.stripe.com/api/balance?lang=node) in the Stripe API doc. 
 * Explain what can be accomplished with API, how the developer can use the API.
+> [!NOTE]
+> Depending on the format of the API documentation, this type of info would probably be incorporated with the Requests and Responses info instead of in its own section.
 
 # Requests and Responses of the Stripe API
 What requests are available and what are the expected responses.
