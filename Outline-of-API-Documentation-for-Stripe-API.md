@@ -1,26 +1,24 @@
-# Outline of API Documentation for Stripe API
-
-## Introduction
+# Introduction
 * What is Stripe
 * Describe the API, i.e., what type of API (REST, JSON, whatever)
 * What is the purpose of the API (financial management of online payments)
 
-## How to Connect to Stripe API
+# How to Connect to Stripe API
 * Create an account with [Stripe](https://stripe.com/).
 * Use the base URL https://api.stripe.com to connect to the Stripe API. 
 
-## How to Authenticate to the Stripe API 
+# How to Authenticate to the Stripe API 
 * List the types of authentications that are supported.
 * Include the type of information needed for each type, where to get the info, and examples.
 
-## Functionality
+# Functionality
 * Functionality corresponds to the [Core Resources](https://docs.stripe.com/api/balance?lang=node) in the Stripe API doc. 
 * Explain what can be accomplished with API, how the developer can use the API.
 
-## Requests and Responses of the Stripe API
+# Requests and Responses of the Stripe API
 What requests are available and what are the expected responses.
 
-### Retrieve Balance
+## Balance
 
 Operation: `GET`
 
